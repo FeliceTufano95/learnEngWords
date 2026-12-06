@@ -1,327 +1,167 @@
 [
     {
-        "english": "to get around something",
-        "italian": "evitare o fuggire da qualcosa",
-        "errors": 0
-    },
-    {
-        "english": "get out of",
-        "italian": "evitare",
-        "errors": 0
-    },
-    {
-        "english": "cradle",
-        "italian": "culla",
-        "errors": 0
-    },
-    {
-        "english": "needle",
-        "italian": "ago (per cucire)",
-        "errors": 0
-    },
-    {
-        "english": "to sew",
-        "italian": "cucire",
-        "errors": 0
-    },
-    {
-        "english": "to play it cool",
-        "italian": "fare il disinvolto",
-        "errors": 0
-    },
-    {
-        "english": "to play hard to get",
-        "italian": "farsi desiderare, fare il difficile",
-        "errors": 0
-    },
-    {
-        "english": "to play it safe",
-        "italian": "non rischiare",
-        "errors": 0
-    },
-    {
-        "english": "creased",
-        "italian": "maltrattata, stropicciata",
-        "errors": 0
-    },
-    {
-        "english": "muggy",
-        "italian": "afoso",
-        "errors": 0
-    },
-    {
-        "english": "sticky",
-        "italian": "appiccicoso, sudaticcio",
-        "errors": 0
-    },
-    {
-        "english": "neat",
-        "italian": "pulita",
-        "errors": 0
-    },
-    {
-        "english": "take after",
-        "italian": "assomigliare a un familiare",
-        "errors": 0
-    },
-    {
-        "english": "take apart",
-        "italian": "smontare, separare in pezzi",
-        "errors": 0
-    },
-    {
-        "english": "match",
-        "italian": "fiammifero",
-        "errors": 0
-    },
-    {
-        "english": "fan",
-        "italian": "ventilatore",
-        "errors": 0
-    },
-    {
-        "english": "sensitive",
-        "italian": "sensibile",
-        "errors": 0
-    },
-    {
-        "english": "welcoming",
-        "italian": "accogliente",
-        "errors": 0
-    },
-    {
-        "english": "tablecloth",
-        "italian": "tovaglia",
-        "errors": 0
-    },
-    {
-        "english": "jar",
-        "italian": "barattolo",
-        "errors": 0
-    },
-    {
-        "english": "can / tin",
-        "italian": "lattina",
-        "errors": 0
-    },
-    {
-        "english": "cork",
-        "italian": "tappo di sughero",
-        "errors": 0
-    },
-    {
-        "english": "lid",
-        "italian": "coperchio",
-        "errors": 0
-    },
-    {
-        "english": "toothpick",
-        "italian": "stuzzicadenti",
-        "errors": 0
-    },
-    {
-        "english": "salt shaker",
-        "italian": "saliera",
-        "errors": 0
-    },
-    {
-        "english": "serve",
-        "italian": "servire",
-        "errors": 0
-    },
-    {
-        "english": "to slice",
-        "italian": "affettare",
-        "errors": 0
-    },
-    {
-        "english": "to spread",
-        "italian": "spalmare",
-        "errors": 0
-    },
-    {
-        "english": "to dip",
-        "italian": "intingere",
-        "errors": 0
-    },
-    {
-        "english": "vinegar",
-        "italian": "aceto",
-        "errors": 0
-    },
-    {
-        "english": "dressing",
-        "italian": "condimento",
-        "errors": 0
-    },
-    {
-        "english": "basil",
-        "italian": "basilico",
-        "errors": 0
-    },
-    {
-        "english": "parsley",
-        "italian": "prezzemolo",
-        "errors": 0
-    },
-    {
-        "english": "rosemary",
-        "italian": "rosmarino",
-        "errors": 0
-    },
-    {
-        "english": "breadcrumbs",
-        "italian": "pangrattato",
-        "errors": 0
-    },
-    {
-        "english": "wheat",
-        "italian": "grano",
-        "errors": 0
-    },
-    {
-        "english": "corn",
-        "italian": "mais",
-        "errors": 0
-    },
-    {
-        "english": "ham",
-        "italian": "prosciutto",
-        "errors": 0
-    },
-    {
-        "english": "veal",
-        "italian": "carne di vitello",
-        "errors": 0
-    },
-    {
-        "english": "beaf",
-        "italian": "carne di manzo",
-        "errors": 0
-    },
-    {
-        "english": "tuna",
-        "italian": "tonno",
-        "errors": 0
-    },
-    {
-        "english": "shrimp / prawn",
-        "italian": "gambero",
-        "errors": 0
-    },
-    {
-        "english": "mussel",
-        "italian": "cozza",
-        "errors": 0
-    },
-    {
-        "english": "pea",
-        "italian": "pisello",
-        "errors": 0
-    },
-    {
-        "english": "celery",
-        "italian": "sedano",
-        "errors": 0
-    },
-    {
-        "english": "artichoke",
-        "italian": "carciofo",
-        "errors": 0
-    },
-    {
-        "english": "pear",
-        "italian": "pera",
-        "errors": 0
-    },
-    {
-        "english": "peach",
-        "italian": "pesca",
-        "errors": 0
-    },
-    {
-        "english": "apricot",
-        "italian": "albicocca",
-        "errors": 0
-    },
-    {
-        "english": "plum",
-        "italian": "prugna",
-        "errors": 0
-    },
-    {
-        "english": "egg white",
-        "italian": "albume",
-        "errors": 0
-    },
-    {
-        "english": "egg yolk",
-        "italian": "tuorlo",
-        "errors": 0
-    },
-    {
-        "english": "pie",
-        "italian": "crostata",
-        "errors": 0
-    },
-    {
-        "english": "cocoa",
-        "italian": "cacao",
-        "errors": 0
-    },
-    {
-        "english": "cinnamon",
-        "italian": "cannella",
-        "errors": 0
-    },
-    {
-        "english": "almond",
-        "italian": "mandorla",
-        "errors": 0
-    },
-    {
-        "english": "hezelnut",
-        "italian": "nocciola",
-        "errors": 0
-    },
-    {
-        "english": "to roast",
-        "italian": "arrostire",
-        "errors": 0
-    },
-    {
-        "english": "to grill",
-        "italian": "grigliare",
-        "errors": 0
-    },
-    {
-        "english": "to hit it off",
-        "italian": "andare subito d'accordo",
-        "errors": 0
-    },
-    {
-        "english": "to patch things up",
-        "italian": "ricucire i rapport",
-        "errors": 0
-    },
-    {
         "english": "to drift apart",
         "italian": "allontanarsi l'uno dall'altro",
         "errors": 0
     },
     {
-        "english": "to fall behind",
-        "italian": "restare indietro con qualcosa",
+        "english": "miffed",
+        "italian": "irritato/arrabbiato",
         "errors": 0
     },
     {
-        "english": "to fill in for someone",
-        "italian": "sostituire qualcuno temporaneamente",
+        "english": "sham",
+        "italian": "farsa",
         "errors": 0
     },
     {
-        "english": "get off",
-        "italian": "scendere da un mezzo",
+        "english": "ruthless",
+        "italian": "senza pietà",
+        "errors": 0
+    },
+    {
+        "english": "reckless",
+        "italian": "spericolato",
+        "errors": 0
+    },
+    {
+        "english": "he is difficult to get hold of",
+        "italian": "è difficile da reperire",
+        "errors": 0
+    },
+    {
+        "english": "dismay",
+        "italian": "sgomento",
+        "errors": 0
+    },
+    {
+        "english": "to gloat",
+        "italian": "vantarsi",
+        "errors": 1
+    },
+    {
+        "english": "to budge",
+        "italian": "spostarsi un pò",
+        "errors": 5
+    },
+    {
+        "english": "to dawdle",
+        "italian": "perdere tempo",
+        "errors": 13
+    },
+    {
+        "english": "chasing pavement",
+        "italian": "fare tentativi inutili",
+        "errors": 0
+    },
+    {
+        "english": "whisk",
+        "italian": "frusta per montare",
+        "errors": 0
+    },
+    {
+        "english": "cutting board",
+        "italian": "tagliere",
+        "errors": 0
+    },
+    {
+        "english": "glass cooktop",
+        "italian": "forno a induzione",
+        "errors": 0
+    },
+    {
+        "english": "microwave",
+        "italian": "forno a microonde",
+        "errors": 0
+    },
+    {
+        "english": "pan",
+        "italian": "padella",
+        "errors": 0
+    },
+    {
+        "english": "blender",
+        "italian": "frullatore",
+        "errors": 0
+    },
+    {
+        "english": "rolling pin",
+        "italian": "mattarello",
+        "errors": 0
+    },
+    {
+        "english": "you are breaking up",
+        "italian": "ti sento a scatti",
+        "errors": 0
+    },
+    {
+        "english": "I didn't get around to calling you",
+        "italian": "non ho fatto in tempo a chiamarti",
+        "errors": 0
+    },
+    {
+        "english": "grating",
+        "italian": "grattugiare",
+        "errors": 0
+    },
+    {
+        "english": "leftovers",
+        "italian": "avanzi del giorno prima",
+        "errors": 0
+    },
+    {
+        "english": "throw something togheter",
+        "italian": "preparare qualcosa al volo da mangiare",
+        "errors": 0
+    },
+    {
+        "english": "eat on go",
+        "italian": "mangiare qualcosa al volo",
+        "errors": 0
+    },
+    {
+        "english": "landlord",
+        "italian": "proprietario di casa",
+        "errors": 0
+    },
+    {
+        "english": "put the rent up",
+        "italian": "umentare l'affitto",
+        "errors": 0
+    },
+    {
+        "english": "rush hour",
+        "italian": "l'ora di punta",
+        "errors": 0
+    },
+    {
+        "english": "daily commute",
+        "italian": "tragitto casa-lavoro",
+        "errors": 0
+    },
+    {
+        "english": "feel groggy",
+        "italian": "sentirsi intontiti appena svegli",
+        "errors": 0
+    },
+    {
+        "english": "sideburns",
+        "italian": "basette",
+        "errors": 0
+    },
+    {
+        "english": "radiator",
+        "italian": "termosifone",
+        "errors": 0
+    },
+    {
+        "english": "copper",
+        "italian": "rame",
+        "errors": 0
+    },
+    {
+        "english": "log",
+        "italian": "pezzo di legno",
         "errors": 0
     }
 ]

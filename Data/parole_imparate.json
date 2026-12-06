@@ -3586,5 +3586,585 @@
     {
         "english": "mischievous",
         "italian": "dispettoso"
+    },
+    {
+        "english": "to get around something",
+        "italian": "evitare o fuggire da qualcosa"
+    },
+    {
+        "english": "get out of",
+        "italian": "evitare"
+    },
+    {
+        "english": "cradle",
+        "italian": "culla"
+    },
+    {
+        "english": "needle",
+        "italian": "ago (per cucire)"
+    },
+    {
+        "english": "to sew",
+        "italian": "cucire"
+    },
+    {
+        "english": "to play it cool",
+        "italian": "fare il disinvolto"
+    },
+    {
+        "english": "to play hard to get",
+        "italian": "farsi desiderare, fare il difficile"
+    },
+    {
+        "english": "to play it safe",
+        "italian": "non rischiare"
+    },
+    {
+        "english": "creased",
+        "italian": "maltrattata, stropicciata"
+    },
+    {
+        "english": "muggy",
+        "italian": "afoso"
+    },
+    {
+        "english": "sticky",
+        "italian": "appiccicoso, sudaticcio"
+    },
+    {
+        "english": "neat",
+        "italian": "pulita"
+    },
+    {
+        "english": "take after",
+        "italian": "assomigliare a un familiare"
+    },
+    {
+        "english": "take apart",
+        "italian": "smontare, separare in pezzi"
+    },
+    {
+        "english": "match",
+        "italian": "fiammifero"
+    },
+    {
+        "english": "fan",
+        "italian": "ventilatore"
+    },
+    {
+        "english": "sensitive",
+        "italian": "sensibile"
+    },
+    {
+        "english": "welcoming",
+        "italian": "accogliente"
+    },
+    {
+        "english": "tablecloth",
+        "italian": "tovaglia"
+    },
+    {
+        "english": "jar",
+        "italian": "barattolo"
+    },
+    {
+        "english": "can / tin",
+        "italian": "lattina"
+    },
+    {
+        "english": "cork",
+        "italian": "tappo di sughero"
+    },
+    {
+        "english": "lid",
+        "italian": "coperchio"
+    },
+    {
+        "english": "toothpick",
+        "italian": "stuzzicadenti"
+    },
+    {
+        "english": "salt shaker",
+        "italian": "saliera"
+    },
+    {
+        "english": "serve",
+        "italian": "servire"
+    },
+    {
+        "english": "to slice",
+        "italian": "affettare"
+    },
+    {
+        "english": "to spread",
+        "italian": "spalmare"
+    },
+    {
+        "english": "to dip",
+        "italian": "intingere"
+    },
+    {
+        "english": "vinegar",
+        "italian": "aceto"
+    },
+    {
+        "english": "dressing",
+        "italian": "condimento"
+    },
+    {
+        "english": "basil",
+        "italian": "basilico"
+    },
+    {
+        "english": "parsley",
+        "italian": "prezzemolo"
+    },
+    {
+        "english": "rosemary",
+        "italian": "rosmarino"
+    },
+    {
+        "english": "breadcrumbs",
+        "italian": "pangrattato"
+    },
+    {
+        "english": "wheat",
+        "italian": "grano"
+    },
+    {
+        "english": "corn",
+        "italian": "mais"
+    },
+    {
+        "english": "ham",
+        "italian": "prosciutto"
+    },
+    {
+        "english": "veal",
+        "italian": "carne di vitello"
+    },
+    {
+        "english": "beaf",
+        "italian": "carne di manzo"
+    },
+    {
+        "english": "tuna",
+        "italian": "tonno"
+    },
+    {
+        "english": "shrimp / prawn",
+        "italian": "gambero"
+    },
+    {
+        "english": "mussel",
+        "italian": "cozza"
+    },
+    {
+        "english": "pea",
+        "italian": "pisello"
+    },
+    {
+        "english": "celery",
+        "italian": "sedano"
+    },
+    {
+        "english": "artichoke",
+        "italian": "carciofo"
+    },
+    {
+        "english": "pear",
+        "italian": "pera"
+    },
+    {
+        "english": "peach",
+        "italian": "pesca"
+    },
+    {
+        "english": "apricot",
+        "italian": "albicocca"
+    },
+    {
+        "english": "plum",
+        "italian": "prugna"
+    },
+    {
+        "english": "egg white",
+        "italian": "albume"
+    },
+    {
+        "english": "egg yolk",
+        "italian": "tuorlo"
+    },
+    {
+        "english": "pie",
+        "italian": "crostata"
+    },
+    {
+        "english": "cocoa",
+        "italian": "cacao"
+    },
+    {
+        "english": "cinnamon",
+        "italian": "cannella"
+    },
+    {
+        "english": "almond",
+        "italian": "mandorla"
+    },
+    {
+        "english": "hezelnut",
+        "italian": "nocciola"
+    },
+    {
+        "english": "to roast",
+        "italian": "arrostire"
+    },
+    {
+        "english": "to grill",
+        "italian": "grigliare"
+    },
+    {
+        "english": "to hit it off",
+        "italian": "andare subito d'accordo"
+    },
+    {
+        "english": "to patch things up",
+        "italian": "ricucire i rapport"
+    },
+    {
+        "english": "get off",
+        "italian": "scendere da un mezzo"
+    },
+    {
+        "english": "something came up",
+        "italian": "è successo un imprevisto"
+    },
+    {
+        "english": "fine",
+        "italian": "multa"
+    },
+    {
+        "english": "cradling",
+        "italian": "cullare"
+    },
+    {
+        "english": "to worship",
+        "italian": "adorare"
+    },
+    {
+        "english": "to tiptoe",
+        "italian": "camminare in punta di piedi"
+    },
+    {
+        "english": "to jog",
+        "italian": "corsetta leggera"
+    },
+    {
+        "english": "to limp",
+        "italian": "zoppicare"
+    },
+    {
+        "english": "to make out",
+        "italian": "pomiciare"
+    },
+    {
+        "english": "coy",
+        "italian": "timido, fare il prezioso"
+    },
+    {
+        "english": "Can I get by?",
+        "italian": "posso passare?"
+    },
+    {
+        "english": "move over a little",
+        "italian": "spostati un pò (fammi spazio)"
+    },
+    {
+        "english": "to go",
+        "italian": "da portare (es. pizzetta)"
+    },
+    {
+        "english": "grump",
+        "italian": "musone, brontolone"
+    },
+    {
+        "english": "brown-noser",
+        "italian": "lecchino"
+    },
+    {
+        "english": "smartass",
+        "italian": "saputello, saccente"
+    },
+    {
+        "english": "motor mouth",
+        "italian": "logorroico"
+    },
+    {
+        "english": "to steam",
+        "italian": "cuocere a vapore"
+    },
+    {
+        "english": "blocked nose/ stuffy nose",
+        "italian": "naso chiuso"
+    },
+    {
+        "english": "cold",
+        "italian": "raffreddore"
+    },
+    {
+        "english": "flu",
+        "italian": "influenza"
+    },
+    {
+        "english": "hail",
+        "italian": "grandine"
+    },
+    {
+        "english": "barefoot",
+        "italian": "a piedi nudi"
+    },
+    {
+        "english": "banister",
+        "italian": "ringhiera"
+    },
+    {
+        "english": "to strum",
+        "italian": "strimpellare"
+    },
+    {
+        "english": "freakish",
+        "italian": "bizzarro"
+    },
+    {
+        "english": "eyelashes",
+        "italian": "ciglia"
+    },
+    {
+        "english": "drawer",
+        "italian": "cassetto"
+    },
+    {
+        "english": "turn me on",
+        "italian": "mi fa eccitare (arrapare)"
+    },
+    {
+        "english": "convenient",
+        "italian": "comodo, pratico"
+    },
+    {
+        "english": "windshield wiper",
+        "italian": "tergicristalli"
+    },
+    {
+        "english": "side mirror",
+        "italian": "specchietto laterale della macchina"
+    },
+    {
+        "english": "freak",
+        "italian": "stravagante (in modo negativo)"
+    },
+    {
+        "english": "to fall behind",
+        "italian": "restare indietro con qualcosa"
+    },
+    {
+        "english": "to fill in for someone",
+        "italian": "sostituire qualcuno temporaneamente"
+    },
+    {
+        "english": "upbringing",
+        "italian": "educare, crescere"
+    },
+    {
+        "english": "fall off",
+        "italian": "cadere da"
+    },
+    {
+        "english": "fall over",
+        "italian": "inciampare"
+    },
+    {
+        "english": "fall through",
+        "italian": "saltare, non andare in porto"
+    },
+    {
+        "english": "to crawl",
+        "italian": "strisciare"
+    },
+    {
+        "english": "blow the nose",
+        "italian": "soffiare il naso"
+    },
+    {
+        "english": "sidekick",
+        "italian": "spalla, braccio destro, aiutante"
+    },
+    {
+        "english": "cutlery",
+        "italian": "posate"
+    },
+    {
+        "english": "joint",
+        "italian": "canna (erba)"
+    },
+    {
+        "english": "niece",
+        "italian": "nipote femmina"
+    },
+    {
+        "english": "niblings",
+        "italian": "nipoti (figli di fratelli)"
+    },
+    {
+        "english": "spouses",
+        "italian": "coniugi"
+    },
+    {
+        "english": "educated",
+        "italian": "istruito"
+    },
+    {
+        "english": "sympathetic",
+        "italian": "comprensivo"
+    },
+    {
+        "english": "worthwhile",
+        "italian": "qualcosa di cui vale la pena"
+    },
+    {
+        "english": "gulf",
+        "italian": "divario (tra due persone)"
+    },
+    {
+        "english": "headlight",
+        "italian": "faro della macchina"
+    },
+    {
+        "english": "be worked up over something",
+        "italian": "essere agitato per qualcosa"
+    },
+    {
+        "english": "run it by you",
+        "italian": "sottoporlo a te, chiederti un parere"
+    },
+    {
+        "english": "set foot in",
+        "italian": "mettere piede da qualche parte"
+    },
+    {
+        "english": "talk up someone/something",
+        "italian": "esaltare"
+    },
+    {
+        "english": "butcher",
+        "italian": "macellaio"
+    },
+    {
+        "english": "run late",
+        "italian": "essere in ritardo"
+    },
+    {
+        "english": "eggplant",
+        "italian": "melanzana"
+    },
+    {
+        "english": "mortgage",
+        "italian": "mutuo"
+    },
+    {
+        "english": "aroused",
+        "italian": "eccitato (Sessualmente)"
+    },
+    {
+        "english": "horny",
+        "italian": "arrapato"
+    },
+    {
+        "english": "all along",
+        "italian": "fin dall'inizio"
+    },
+    {
+        "english": "tangerine",
+        "italian": "mandarino"
+    },
+    {
+        "english": "speaks volumes",
+        "italian": "la dice lunga"
+    },
+    {
+        "english": "to hoover",
+        "italian": "passare l'aspirapolvere"
+    },
+    {
+        "english": "to flush",
+        "italian": "tirare lo sciacquone"
+    },
+    {
+        "english": "to drain",
+        "italian": "far scolare l'acqua nel rubinetto"
+    },
+    {
+        "english": "raw",
+        "italian": "puro, innato"
+    },
+    {
+        "english": "wimp",
+        "italian": "fifone, debole"
+    },
+    {
+        "english": "being nonplussed",
+        "italian": "essere spiazzato/perplesso"
+    },
+    {
+        "english": "nightmarish",
+        "italian": "da incubo"
+    },
+    {
+        "english": "pimple",
+        "italian": "brufolo"
+    },
+    {
+        "english": "to claim",
+        "italian": "rivendicare"
+    },
+    {
+        "english": "empowered",
+        "italian": "potenziato"
+    },
+    {
+        "english": "squatting",
+        "italian": "occupazione abusiva"
+    },
+    {
+        "english": "squotter",
+        "italian": "occupante abusivo"
+    },
+    {
+        "english": "coal",
+        "italian": "carbone"
+    },
+    {
+        "english": "will",
+        "italian": "volonta"
+    },
+    {
+        "english": "willingness",
+        "italian": "disponibilità, apertura"
+    },
+    {
+        "english": "to portray",
+        "italian": "rappresentare"
+    },
+    {
+        "english": "portrait",
+        "italian": "ritratto"
+    },
+    {
+        "english": "goatee",
+        "italian": "pizzetto"
+    },
+    {
+        "english": "period of mourning",
+        "italian": "periodo di lutto"
     }
 ]
