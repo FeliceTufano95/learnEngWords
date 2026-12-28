@@ -1,167 +1,127 @@
 [
     {
-        "english": "to drift apart",
-        "italian": "allontanarsi l'uno dall'altro",
-        "errors": 0
-    },
-    {
-        "english": "miffed",
-        "italian": "irritato/arrabbiato",
-        "errors": 0
-    },
-    {
-        "english": "sham",
-        "italian": "farsa",
-        "errors": 0
-    },
-    {
-        "english": "ruthless",
-        "italian": "senza pietà",
-        "errors": 0
-    },
-    {
         "english": "reckless",
         "italian": "spericolato",
         "errors": 0
     },
     {
-        "english": "he is difficult to get hold of",
-        "italian": "è difficile da reperire",
+        "english": "to dawdle",
+        "italian": "perdere tempo",
+        "errors": 24
+    },
+    {
+        "english": "lukewarm",
+        "italian": "tiepido",
         "errors": 0
     },
     {
-        "english": "dismay",
-        "italian": "sgomento",
+        "english": "to take you in",
+        "italian": "arrestarti",
         "errors": 0
     },
     {
-        "english": "to gloat",
-        "italian": "vantarsi",
+        "english": "scraps",
+        "italian": "avanzi di cibo da dare agli animali",
+        "errors": 0
+    },
+    {
+        "english": "cheeky",
+        "italian": "sfacciato",
+        "errors": 0
+    },
+    {
+        "english": "to overtake",
+        "italian": "sorpassare",
+        "errors": 0
+    },
+    {
+        "english": "burp",
+        "italian": "rutto",
+        "errors": 0
+    },
+    {
+        "english": "ladle",
+        "italian": "mestolo",
+        "errors": 0
+    },
+    {
+        "english": "manhole",
+        "italian": "tombino",
         "errors": 1
     },
     {
-        "english": "to budge",
-        "italian": "spostarsi un pò",
-        "errors": 5
-    },
-    {
-        "english": "to dawdle",
-        "italian": "perdere tempo",
-        "errors": 13
-    },
-    {
-        "english": "chasing pavement",
-        "italian": "fare tentativi inutili",
+        "english": "traffic cone",
+        "italian": "cono stradale",
         "errors": 0
     },
     {
-        "english": "whisk",
-        "italian": "frusta per montare",
+        "english": "pothole",
+        "italian": "buca della strada",
         "errors": 0
     },
     {
-        "english": "cutting board",
-        "italian": "tagliere",
+        "english": "pot",
+        "italian": "pentola",
         "errors": 0
     },
     {
-        "english": "glass cooktop",
-        "italian": "forno a induzione",
+        "english": "the other way around",
+        "italian": "l'opposto di un concetto (era l'opposto di ciò che pensavo)",
         "errors": 0
     },
     {
-        "english": "microwave",
-        "italian": "forno a microonde",
+        "english": "on the off chance",
+        "italian": "casomai, nell'eventualità, nel caso in cui",
         "errors": 0
     },
     {
-        "english": "pan",
-        "italian": "padella",
+        "english": "made of",
+        "italian": "composto, fatto da (quando si vede ancora il materiale esempio scrivania di legno)",
         "errors": 0
     },
     {
-        "english": "blender",
-        "italian": "frullatore",
+        "english": "made from",
+        "italian": "composto, fatto da (quando il materiale non lo vedi più ad esempio la carta dagli alberi)",
         "errors": 0
     },
     {
-        "english": "rolling pin",
-        "italian": "mattarello",
+        "english": "made out of",
+        "italian": "composto, fatto usando qualcosa",
         "errors": 0
     },
     {
-        "english": "you are breaking up",
-        "italian": "ti sento a scatti",
+        "english": "made with",
+        "italian": "per descrivere uno degli elementi che compone qualcosa",
         "errors": 0
     },
     {
-        "english": "I didn't get around to calling you",
-        "italian": "non ho fatto in tempo a chiamarti",
+        "english": "sturdy",
+        "italian": "resistente, robusto",
         "errors": 0
     },
     {
-        "english": "grating",
-        "italian": "grattugiare",
+        "english": "fimsy",
+        "italian": "debole",
         "errors": 0
     },
     {
-        "english": "leftovers",
-        "italian": "avanzi del giorno prima",
+        "english": "scarce",
+        "italian": "scarso, che scarseggia",
         "errors": 0
     },
     {
-        "english": "throw something togheter",
-        "italian": "preparare qualcosa al volo da mangiare",
+        "english": "subtle",
+        "italian": "impercettible, velato",
         "errors": 0
     },
     {
-        "english": "eat on go",
-        "italian": "mangiare qualcosa al volo",
+        "english": "make up for",
+        "italian": "compensare",
         "errors": 0
     },
     {
-        "english": "landlord",
-        "italian": "proprietario di casa",
-        "errors": 0
-    },
-    {
-        "english": "put the rent up",
-        "italian": "umentare l'affitto",
-        "errors": 0
-    },
-    {
-        "english": "rush hour",
-        "italian": "l'ora di punta",
-        "errors": 0
-    },
-    {
-        "english": "daily commute",
-        "italian": "tragitto casa-lavoro",
-        "errors": 0
-    },
-    {
-        "english": "feel groggy",
-        "italian": "sentirsi intontiti appena svegli",
-        "errors": 0
-    },
-    {
-        "english": "sideburns",
-        "italian": "basette",
-        "errors": 0
-    },
-    {
-        "english": "radiator",
-        "italian": "termosifone",
-        "errors": 0
-    },
-    {
-        "english": "copper",
-        "italian": "rame",
-        "errors": 0
-    },
-    {
-        "english": "log",
-        "italian": "pezzo di legno",
+        "english": "every other day",
+        "italian": "un giorno si e uno no",
         "errors": 0
     }
 ]
