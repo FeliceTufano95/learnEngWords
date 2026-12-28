@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Learn ENG</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px 16px;
+      background: #f3f5f9;
+      color: #182230;
+      font-family: system-ui, sans-serif;
+    }
+
+    main {
+      max-width: 520px;
+      margin: auto;
+    }
+
+    .card {
+      padding: 24px;
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 4px 20px #0000000d;
+    }
+
+    h1 {
+      margin-top: 0;
+    }
+
+    label {
+      display: block;
+      margin-top: 20px;
+      margin-bottom: 8px;
+      font-weight: 600;
+    }
+
+    select, input, button {
+      width: 100%;
+      padding: 14px;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      font: inherit;
+    }
+
+    button {
+      margin-top: 12px;
+      background: #175cd3;
+      color: white;
+      border: none;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+
+    button.secondary {
+      background: #e8edf5;
+      color: #182230;
+    }
+
+    button:disabled {
+      opacity: 0.5;
+      cursor: default;
+    }
+
+    .muted {
+      color: #526174;
+      font-size: 0.95rem;
+    }
+
+    #word {
+      margin: 28px 0;
+      font-size: 2rem;
+      overflow-wrap: anywhere;
+    }
+
+    #translation {
+      padding: 16px;
+      background: #eef4ff;
+      border-radius: 10px;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <h1>Learn ENG</h1>
+    <p class="muted">
+      Ripasso di sola lettura: i quiz non modificano parole o errori.
+    </p>
+
+    <section id="setup" class="card">
+      <label for="mode">Tipo di quiz</label>
+      <select id="mode">
+        <option value="normal">Quiz normale</option>
+        <option value="learned">Quiz parole memorizzate</option>
+      </select>
+
+      <label for="count">Numero di parole</label>
+      <input id="count" type="number" min="1" step="1" value="5">
+
+      <p id="availability" class="muted"></p>
+      <button id="start" disabled>Inizia quiz</button>
+    </section>
+
+    <section id="quiz" class="card" hidden>
+      <p id="progress" class="muted"></p>
+      <h2 id="word"></h2>
+
+      <div id="answers">
+        <button id="remember">La ricordo</button>
+        <button id="forget" class="secondary">Non la ricordo</button>
+      </div>
+
+      <p id="translation" hidden></p>
+      <button id="next" hidden>Prossima parola</button>
+      <button id="quit" class="secondary">Torna al menu</button>
+    </section>
+
+    <p id="status" role="status" aria-live="polite"></p>
+  </main>
+
+  <script>
+    "use strict";
+
+    const $ = (id) => document.getElementById(id);
+
+    const files = {
+      normal: "./Data/parole.json",
+      learned: "./Data/parole_imparate.json"
+    };
+
+    let availableWords = [];
+    let selectedWords = [];
+    let currentIndex = 0;
+    let forgottenCount = 0;
+    let loadVersion = 0;
+
+    async function loadWords() {
+      // Evita che una richiesta precedente sostituisca il quiz scelto dopo.
+      const version = ++loadVersion;
+      const mode = $("mode").value;
+
+      availableWords = [];
+      $("start").disabled = true;
+      $("availability").textContent = "";
+      $("status").textContent = "Caricamento parole...";
+
+      try {
+        const response = await fetch(files[mode], { cache: "no-store" });
+
+        if (!response.ok) {
+          throw new Error(`Caricamento fallito: HTTP ${response.status}.`);
+        }
+
+        const data = await response.json();
+
+        if (!Array.isArray(data)) {
+          throw new Error("Il JSON deve contenere una lista di parole.");
+        }
+
+        const valid = data.every((word) =>
+          word !== null &&
+          typeof word === "object" &&
+          typeof word.english === "string" &&
+          typeof word.italian === "string" &&
+          (
+            mode !== "normal" ||
+            (Number.isInteger(word.errors) && word.errors >= 0)
+          )
+        );
+
+        if (!valid) {
+          throw new Error("Alcune parole hanno campi mancanti o non validi.");
+        }
+
+        if (version !== loadVersion) return;
+
+        availableWords = data;
+        $("availability").textContent = `${data.length} parole disponibili.`;
+        $("start").disabled = data.length === 0;
+        $("status").textContent = data.length
+          ? ""
+          : "Non ci sono parole per questo quiz.";
+      } catch (error) {
+        if (version !== loadVersion) return;
+        $("status").textContent = `Impossibile leggere le parole. ${error.message}`;
+      }
+    }
+
+    function sampleWords(words, count, weighted) {
+      const pool = [...words];
+      const result = [];
+
+      while (result.length < count && pool.length > 0) {
+        const weights = pool.map((word) =>
+          weighted
+            ? (word.errors === 0 ? 1.5 : word.errors + 1)
+            : 1
+        );
+
+        const total = weights.reduce((sum, weight) => sum + weight, 0);
+        let ticket = Math.random() * total;
+        let index = pool.length - 1;
+
+        for (let i = 0; i < weights.length; i++) {
+          ticket -= weights[i];
+
+          if (ticket < 0) {
+            index = i;
+            break;
+          }
+        }
+
+        result.push(pool.splice(index, 1)[0]);
+      }
+
+      return result;
+    }
+
+    function showWord() {
+      const word = selectedWords[currentIndex];
+
+      $("progress").textContent =
+        `Parola ${currentIndex + 1} di ${selectedWords.length}`;
+
+      $("word").textContent = word.english;
+      $("translation").textContent = "";
+      $("translation").hidden = true;
+      $("answers").hidden = false;
+      $("next").hidden = true;
+      $("next").textContent =
+        currentIndex === selectedWords.length - 1
+          ? "Termina quiz"
+          : "Prossima parola";
+    }
+
+    function returnToMenu(message = "") {
+      $("quiz").hidden = true;
+      $("setup").hidden = false;
+      $("status").textContent = message;
+    }
+
+    function advance() {
+      currentIndex++;
+
+      if (currentIndex >= selectedWords.length) {
+        returnToMenu(
+          `Quiz completato! Parole ricordate: ` +
+          `${selectedWords.length - forgottenCount}/${selectedWords.length}. ` +
+          `Nessun dato è stato modificato.`
+        );
+        return;
+      }
+
+      showWord();
+    }
+
+    $("mode").addEventListener("change", loadWords);
+
+    $("start").addEventListener("click", () => {
+      const count = Number($("count").value);
+
+      if (!Number.isSafeInteger(count) || count < 1) {
+        $("status").textContent =
+          "Inserisci un numero intero di parole maggiore di zero.";
+        return;
+      }
+
+      if (availableWords.length === 0) return;
+
+      selectedWords = sampleWords(
+        availableWords,
+        Math.min(count, availableWords.length),
+        $("mode").value === "normal"
+      );
+
+      currentIndex = 0;
+      forgottenCount = 0;
+
+      $("status").textContent = "";
+      $("setup").hidden = true;
+      $("quiz").hidden = false;
+
+      showWord();
+    });
+
+    $("remember").addEventListener("click", advance);
+
+    $("forget").addEventListener("click", () => {
+      forgottenCount++;
+      $("translation").textContent =
+        selectedWords[currentIndex].italian;
+      $("translation").hidden = false;
+      $("answers").hidden = true;
+      $("next").hidden = false;
+    });
+
+    $("next").addEventListener("click", advance);
+
+    $("quit").addEventListener("click", () => {
+      returnToMenu("Quiz interrotto. Nessun dato è stato modificato.");
+    });
+
+    loadWords();
+  </script>
+</body>
+</html>
