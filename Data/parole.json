@@ -1,58 +1,13 @@
 [
     {
-        "english": "reckless",
-        "italian": "spericolato",
-        "errors": 0
-    },
-    {
-        "english": "to dawdle",
-        "italian": "perdere tempo",
-        "errors": 24
-    },
-    {
-        "english": "lukewarm",
-        "italian": "tiepido",
-        "errors": 0
-    },
-    {
-        "english": "to take you in",
-        "italian": "arrestarti",
-        "errors": 0
-    },
-    {
-        "english": "scraps",
-        "italian": "avanzi di cibo da dare agli animali",
-        "errors": 0
-    },
-    {
-        "english": "cheeky",
-        "italian": "sfacciato",
-        "errors": 0
-    },
-    {
-        "english": "to overtake",
-        "italian": "sorpassare",
-        "errors": 0
-    },
-    {
-        "english": "burp",
-        "italian": "rutto",
-        "errors": 0
-    },
-    {
         "english": "ladle",
         "italian": "mestolo",
-        "errors": 0
+        "errors": 1
     },
     {
         "english": "manhole",
         "italian": "tombino",
         "errors": 1
-    },
-    {
-        "english": "traffic cone",
-        "italian": "cono stradale",
-        "errors": 0
     },
     {
         "english": "pothole",
@@ -100,28 +55,48 @@
         "errors": 0
     },
     {
-        "english": "fimsy",
-        "italian": "debole",
-        "errors": 0
-    },
-    {
-        "english": "scarce",
-        "italian": "scarso, che scarseggia",
-        "errors": 0
-    },
-    {
-        "english": "subtle",
-        "italian": "impercettible, velato",
-        "errors": 0
-    },
-    {
-        "english": "make up for",
-        "italian": "compensare",
-        "errors": 0
-    },
-    {
         "english": "every other day",
         "italian": "un giorno si e uno no",
+        "errors": 0
+    },
+    {
+        "english": "secular",
+        "italian": "uno stato laico",
+        "errors": 0
+    },
+    {
+        "english": "it warrants your attention",
+        "italian": "merita la tua attenzione",
+        "errors": 0
+    },
+    {
+        "english": "to get around to doing something",
+        "italian": "trovare il tempo di fare qualcosa",
+        "errors": 0
+    },
+    {
+        "english": "I have been meaning to",
+        "italian": "avevo intenzione di, è da un pò di tempo che volevo",
+        "errors": 0
+    },
+    {
+        "english": "to kidnap",
+        "italian": "rapire una persona, sequestrare",
+        "errors": 0
+    },
+    {
+        "english": "ransom",
+        "italian": "riscatto pagato nei rapimenti",
+        "errors": 0
+    },
+    {
+        "english": "sneaky",
+        "italian": "subdolo",
+        "errors": 0
+    },
+    {
+        "english": "it is hearsay",
+        "italian": "è per sentito dire, voci di corridoio",
         "errors": 0
     }
 ]
